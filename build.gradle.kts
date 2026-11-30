@@ -37,6 +37,8 @@ dependencies {
 	testImplementation("org.jetbrains.kotlin:kotlin-test-junit5")
 	testImplementation("org.springframework.security:spring-security-test")
 	testImplementation("io.cucumber:cucumber-java:7.20.1")
+	testImplementation("io.cucumber:cucumber-junit-platform-engine:7.20.1")
+	testImplementation("org.junit.platform:junit-platform-suite")
 	testRuntimeOnly("org.junit.platform:junit-platform-launcher")
 }
 
